@@ -29,7 +29,7 @@ Elle permet de créer, organiser et suivre facilement des tâches du quotidien g
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/ton-username/task-flow.git
+git clone https://github.com/salioud007/task-flow.git
 cd task-flow
 npm install
 ```
